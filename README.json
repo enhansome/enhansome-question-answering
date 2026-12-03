@@ -151,7 +151,7 @@
             "open_issues": 53,
             "owner": "facebookresearch",
             "repo": "ParlAI",
-            "stars": 10614,
+            "stars": 10613,
             "topics": []
           },
           "first_seen": "2026-08-28T19:28:57.324Z"
@@ -266,7 +266,7 @@
             "open_issues": 18,
             "owner": "chamkank",
             "repo": "flask-chatterbot",
-            "stars": 371,
+            "stars": 370,
             "topics": [
               "chatterbot",
               "flask"
@@ -346,7 +346,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-02T04:41:21.725Z",
+    "last_updated": "2026-12-03T09:11:45.494Z",
     "original_repository_info": {
       "archived": false,
       "description": "Resources, datasets, papers on Question Answering",
